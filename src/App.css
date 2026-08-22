@@ -1,0 +1,615 @@
+/*Header*/
+.site-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+
+  gap: 2rem;
+}
+
+.title-stack {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 55px;
+}
+
+.site-title {
+  margin: 0;
+}
+
+.front-text{
+  position: relative;
+  font-size: 7rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: white;
+  margin: 0;
+
+
+}
+.shadow-text {
+  position: absolute;
+  font-size: 7rem;
+  top: 10px;
+  left: 10px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: gray;
+  margin: 0;
+
+}
+
+/*Start*/
+.start-button {
+  font-size: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.5em;
+  text-indent: 20px;
+  background-color: red;
+  color: black;
+  transform: translateX(-20px);
+  cursor: pointer;
+  border-radius: 12px;
+  border: 5px solid black;
+}
+.start-button:hover{
+  background-color: darkred;
+}
+
+/*Site*/
+.Site-page{
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  /* background-image: url('/sitepage.png'); */
+  background-color: rgb(20, 12, 12);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-width: 1150px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+}
+
+/*Home*/
+.Home-button {
+  background: transparent;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+  right: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Home-button:hover{
+  opacity: 0.9;
+}
+
+.home-icon {
+  width: 84px;
+  height: auto;
+  display: block;
+}
+
+.home-label {
+  margin-top: 6px;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+}
+
+.about-page .home-label {
+  color: black;
+}
+.home-page{
+  width: 100%;
+  min-height: 100vh;
+  background-image: url('/background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-width: 1150px;
+
+}
+
+.home-button-wrap {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.bin-dropzone {
+  position: static;
+  background: transparent;
+  border: 3px solid transparent;
+  border-radius: 18px;
+  padding: 6px;
+  cursor: default;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.bin-dropzone-active {
+  border-color: #ff5f5f;
+  background-color: rgba(255, 95, 95, 0.15);
+}
+
+.bin-icon {
+  width: 72px;
+  height: auto;
+  display: block;
+}
+
+.bin-label {
+  margin-top: 6px;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+}
+
+.right-panel{
+  display: flex;
+  flex-direction: column;
+}
+
+/*upload*/
+.upload-wrap{
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  bottom: 0;
+
+
+}
+.upload-box{
+  background-color: black;
+  height: 100%;
+  width: 340px;
+  padding: 0 18px 18px;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  /* resize: horizontal;
+  overflow: auto; */
+}
+
+.upload-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-top: 18px;
+}
+
+.upload-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.upload-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  border-radius: 60px;
+}
+.upload-button:disabled{
+  cursor: progress;
+  opacity: 0.7;
+}
+.upload-button:hover{
+  background-color: white;
+}
+
+.upload-button img {
+  width: 96px;
+  height: auto;
+  display: block;
+}
+
+.upload-text{
+  background-color: red;
+  font-size: 24px;
+  margin: 0;
+  text-align: center;
+  padding: 15px 0;
+  border-radius: 0 0 10px 10px;
+  color: white;
+  width: 100%;
+}
+
+.upload-trash-wrap {
+  padding-top: 12px;
+  border-top: 1px solid #3768db;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+}
+/*About*/
+.About-button{
+  background-color: blue;
+  font-size: 30px;
+  left: 10px;
+  cursor: pointer;
+  transform: translateX(-20px);
+  border-radius: 8px;
+  border: 5px solid black;
+
+}
+.About-button:hover{
+  background-color: darkblue;
+}
+
+.Temp-button{
+  background-color: teal;
+  font-size: 30px;
+  left: 10px;
+  cursor: pointer;
+  transform: translateX(-20px);
+  border-radius: 8px;
+  border: 5px solid black;
+}
+
+.Temp-button:hover{
+  background-color: #006d6d;
+}
+
+.github-link {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.45);
+  border: 2px solid white;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.github-link:hover {
+  transform: translateY(-2px);
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.github-icon {
+  width: 32px;
+  height: 32px;
+  fill: white;
+}
+
+.about-section{
+  color: black;
+  font-size: 30px;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+.about-section h1 {
+  font-size: clamp(2.4rem, 4.8vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin: 0 0 24px;
+  text-transform: uppercase;
+}
+
+.about-section p {
+  font-size: clamp(1.1rem, 1.7vw, 1.6rem);
+  margin: 0 0 32px;
+}
+.about-page{
+  width: 100%;
+  min-height: 100vh;
+  background-image: url('/newzealand.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-sizing: border-box;
+  padding-top: 1px;
+}
+
+.temp-page{
+  width: 100%;
+  min-height: 100vh;
+  background-image: url('/sunlight.jpg?v=2');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-sizing: border-box;
+  padding-top: 1px;
+  overflow: hidden;
+}
+
+.temp-section {
+  color: black;
+  margin-top: 120px;
+  transform: scale(1.2);
+  transform-origin: top center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.temp-section input[type="number"] {
+  font-size: 1.2rem;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+
+.temp-section div {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.temp-section label {
+  font-size: 1.1rem;
+  color: black;
+  font-weight: bold;
+}
+
+.temp-section button {
+  font-size: 1.15rem;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 2px solid black;
+  cursor: pointer;
+}
+
+.temp-section p {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+/*file*/
+.file-name {
+  color: red;
+  font-size: 16px;
+  margin-top: 28px;
+  text-align: center;
+  padding: 0 12px;
+  word-break: break-word;
+}
+
+.saved-files {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.saved-files-title {
+  color: white;
+  font-size: 18px;
+  margin: 0;
+  text-align: center;
+}
+
+.saved-file-button {
+  background-color: #1f3f8f;
+  color: white;
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+  word-break: break-word;
+  user-select: none;
+}
+
+.active-file {
+  background-color: #3768db;
+}
+
+.text-preview {
+  margin-top: 18px;
+  background-color: #161616;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.preview-text {
+  color: white;
+  font-size: 14px;
+  line-height: 1.5;
+  max-height: 180px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  margin: 10px 0 0;
+}
+
+/*User Input*/
+.UserInput-wrap {
+  position: relative;
+  margin-top: 40px;
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.chat-thread {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.chat-bubble {
+  max-width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  text-align: left;
+}
+
+.chat-bubble-user {
+  align-self: flex-end;
+  background-color: #1f3f8f;
+  color: white;
+}
+
+.chat-bubble-assistant {
+  align-self: flex-start;
+  background-color: #161616;
+  border: 1px solid #3768db;
+  color: white;
+}
+
+.UserInput-button{
+  background-color: #1f3f8f;
+  color: white;
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.UserInput-button:hover{
+  background-color: #3768db;
+}
+
+.NewChat-button {
+  background-color: #6b1f8f;
+  color: white;
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.NewChat-button:hover {
+  background-color: #8b33b5;
+}
+
+.UserInput-textbox {
+  width: 500px;
+  min-height: 40px;
+  max-height: 180px;
+  max-width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 10px;
+  resize: none;
+  overflow-y: auto;
+
+}
+
+.UserInput {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/*History*/
+.history-sidebar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 300px;
+  bottom: 0;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.history-title{
+  background-color: #1f3f8f;
+  font-size: 24px;
+  margin: 0;
+  text-align: center;
+  padding: 12px 0;
+  border-radius: 0 0 10px 10px;
+  color: white;
+
+}
+
+.history-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+}
+
+.history-home-button {
+  padding: 12px;
+  border-top: 1px solid #3768db;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.history-entry {
+  background-color: #121212;
+  border: 1px solid #3768db;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+
+.history-entry:hover {
+  background-color: #1b1b1b;
+}
+
+.history-item {
+  color: white;
+  font-size: 14px;
+  margin: 0 0 8px;
+  word-break: break-word;
+}
+
+.history-answer {
+  color: #c7d7ff;
+  font-size: 13px;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.site-main {
+  width: auto;
+  min-width: 0;
+  min-height: 100vh;
+  margin-left: 300px;
+  margin-right: 340px;
+  box-sizing: border-box;
+  /* padding: 24px 32px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
